@@ -1,0 +1,8 @@
+node_modules/
+.env
+data/db.json
+uploads/videos/*
+uploads/pdfs/*
+!uploads/videos/.gitkeep
+!uploads/pdfs/.gitkeep
+*.log
